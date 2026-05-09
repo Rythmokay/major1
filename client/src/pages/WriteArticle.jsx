@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import React, { useState } from 'react';
 import { Sparkles, Edit } from 'lucide-react';
 import { useAuth } from '@clerk/clerk-react';
@@ -154,3 +155,16 @@ const WriteArticle = () => {
 };
 
 export default WriteArticle;
+=======
+import React from 'react'
+
+const WriteArticle = () => {
+  return (
+    <div>
+      
+    </div>
+  )
+}
+
+export default WriteArticle
+>>>>>>> 881c5fab4014bcaeb1f8bae9e456a17dcadcc16f

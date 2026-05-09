@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import React, { useEffect, useState } from 'react';
 import { dummyCreationData } from '../assets/assets';
 import { Gem, Sparkles } from 'lucide-react';
@@ -54,3 +55,16 @@ const Dashboard = () => {
 };
 
 export default Dashboard;
+=======
+import React from 'react'
+
+const Dashboard = () => {
+  return (
+    <div>
+      <h1>Dashboard</h1>
+    </div>
+  )
+}
+
+export default Dashboard
+>>>>>>> 881c5fab4014bcaeb1f8bae9e456a17dcadcc16f

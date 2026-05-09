@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import React, { useState } from 'react';
 import { Scissors, Image as ImageIcon } from 'lucide-react';
 
@@ -135,3 +136,16 @@ const RemoveObject = () => {
 };
 
 export default RemoveObject;
+=======
+import React from 'react'
+
+const RemoveObject = () => {
+  return (
+    <div>
+      RemoveOBject
+    </div>
+  )
+}
+
+export default RemoveObject
+>>>>>>> 881c5fab4014bcaeb1f8bae9e456a17dcadcc16f

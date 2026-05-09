@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import React, { useState } from 'react';
 import { Sparkles, Hash } from 'lucide-react';
 import { useAuth } from '@clerk/clerk-react';
@@ -155,3 +156,16 @@ const BlogTitles = () => {
 };
 
 export default BlogTitles;
+=======
+import React from 'react'
+
+const BlogTitles = () => {
+  return (
+    <div>
+      <h1>Blogs </h1>
+    </div>
+  )
+}
+
+export default BlogTitles
+>>>>>>> 881c5fab4014bcaeb1f8bae9e456a17dcadcc16f

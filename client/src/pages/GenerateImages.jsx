@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import React, { useState } from 'react';
 import { Sparkles, Image as ImageIcon } from 'lucide-react';
 
@@ -146,3 +147,16 @@ const GenerateImages = () => {
 };
 
 export default GenerateImages;
+=======
+import React from 'react'
+
+const GenerateImages = () => {
+  return (
+    <div>
+      <h1>Generate Images</h1>
+    </div>
+  )
+}
+
+export default GenerateImages
+>>>>>>> 881c5fab4014bcaeb1f8bae9e456a17dcadcc16f

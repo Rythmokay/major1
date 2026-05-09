@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import React, { useState } from "react";
 import { FileText, UploadCloud } from "lucide-react";
 
@@ -130,3 +131,16 @@ const ResumeReview = () => {
 };
 
 export default ResumeReview;
+=======
+import React from 'react'
+
+const ReviewResume = () => {
+  return (
+    <div>
+      Review Resume
+    </div>
+  )
+}
+
+export default ReviewResume
+>>>>>>> 881c5fab4014bcaeb1f8bae9e456a17dcadcc16f

@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import React, { useState } from "react";
 import { Outlet, useNavigate } from "react-router-dom";
 import { assets } from "../assets/assets";
@@ -50,3 +51,16 @@ const Layout = () => {
 };
 
 export default Layout;
+=======
+import React from 'react'
+
+const Layout = () => {
+  return (
+    <div>
+      Layout
+    </div>
+  )
+}
+
+export default Layout
+>>>>>>> 881c5fab4014bcaeb1f8bae9e456a17dcadcc16f

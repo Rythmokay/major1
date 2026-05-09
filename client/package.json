@@ -10,13 +10,19 @@
     "preview": "vite preview"
   },
   "dependencies": {
+<<<<<<< HEAD
     "@clerk/clerk-react": "^5.61.6",
     "@clerk/react": "^6.4.5",
+=======
+>>>>>>> 881c5fab4014bcaeb1f8bae9e456a17dcadcc16f
     "@tailwindcss/vite": "^4.2.1",
     "lucide-react": "^0.575.0",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
+<<<<<<< HEAD
     "react-markdown": "^10.1.0",
+=======
+>>>>>>> 881c5fab4014bcaeb1f8bae9e456a17dcadcc16f
     "react-router-dom": "^7.13.1",
     "tailwindcss": "^4.2.1"
   },

@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import React, { useEffect } from "react";
 import { Routes, Route } from "react-router-dom";
 import { useAuth } from "@clerk/clerk-react";
@@ -49,3 +50,16 @@ const App = () => {
 };
 
 export default App;
+=======
+import React from 'react'
+
+const App = () => {
+  return (
+    <div>
+      
+    </div>
+  )
+}
+
+export default App
+>>>>>>> 881c5fab4014bcaeb1f8bae9e456a17dcadcc16f

@@ -6,6 +6,7 @@
 
 @theme {
   --color-primary: #5044E5;
+<<<<<<< HEAD
 }
 
 .reset-tw, .reset-tw *{
@@ -14,4 +15,6 @@
 
 .cl-drawerRoot{
   z-index: 10;
+=======
+>>>>>>> 881c5fab4014bcaeb1f8bae9e456a17dcadcc16f
 }

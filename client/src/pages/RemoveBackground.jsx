@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import React, { useState } from 'react';
 import { Eraser, Image as ImageIcon, Download, AlertCircle } from 'lucide-react';
 import { useAuth } from '@clerk/clerk-react';
@@ -219,3 +220,16 @@ const RemoveBackground = () => {
 };
 
 export default RemoveBackground;
+=======
+import React from 'react'
+
+const RemoveBackground = () => {
+  return (
+    <div>
+      remove Background
+    </div>
+  )
+}
+
+export default RemoveBackground
+>>>>>>> 881c5fab4014bcaeb1f8bae9e456a17dcadcc16f

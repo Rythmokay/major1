@@ -1,4 +1,5 @@
 import React from 'react'
+<<<<<<< HEAD
 import Navbar from '../components/Navbar'
 import Hero from '../components/Hero'
 import AiTools from '../components/AiTools'
@@ -15,6 +16,14 @@ const Home = () => {
     <Plan/>
     <Footer/>
     </>
+=======
+
+const Home = () => {
+  return (
+    <div>
+      <h1>Home</h1>
+    </div>
+>>>>>>> 881c5fab4014bcaeb1f8bae9e456a17dcadcc16f
   )
 }
 

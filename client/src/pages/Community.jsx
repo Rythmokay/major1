@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import { useUser } from "@clerk/clerk-react";
 import React, { useEffect, useState } from "react";
 import { dummyPublishedCreationData } from "../assets/assets";
@@ -72,3 +73,16 @@ const Community = () => {
 };
 
 export default Community;
+=======
+import React from 'react'
+
+const Community = () => {
+  return (
+    <div>
+      <h1>Community</h1>
+    </div>
+  )
+}
+
+export default Community
+>>>>>>> 881c5fab4014bcaeb1f8bae9e456a17dcadcc16f
